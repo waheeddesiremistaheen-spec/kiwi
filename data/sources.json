@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "id": "demo-local",
+      "name": "Demo catalog (local files)",
+      "kind": "local",
+      "base_url": "local://demo",
+      "allowed_domains": [
+        "127.0.0.1",
+        "localhost"
+      ],
+      "license_status": "authorized",
+      "requires_js": false,
+      "enabled": true,
+      "notes": "Built-in sample content generated locally by KiwiHub. Use it to try downloads, pause/resume and checksum verification.",
+      "last_scraped_at": "2026-08-24T03:57:35.246657",
+      "created_at": "2026-08-24T03:55:52.370066"
+    }
+  ]
+}
