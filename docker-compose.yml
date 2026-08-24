@@ -1,0 +1,30 @@
+services:
+  backend:
+    build: ./backend
+    container_name: kiwihub-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/data
+      - ./downloads:/downloads
+      - ./logs:/logs
+    environment:
+      KH_DATA_DIR: /data
+      KH_DOWNLOAD_DIR: /downloads
+      KH_LOG_DIR: /logs
+      KH_SERVER_BASE_URL: http://localhost:8000   # browser-facing URL of the API
+      KH_CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      # set a token to protect admin endpoints (scraper, settings, deletes)
+      KH_ADMIN_TOKEN: ""
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: kiwihub-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    environment:
+      KH_BACKEND: http://backend:8000
+    restart: unless-stopped

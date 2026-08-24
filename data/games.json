@@ -1,0 +1,204 @@
+{
+  "games": [
+    {
+      "id": "demo-local:starlight-runner",
+      "title": "Starlight Runner",
+      "description": "A hyper-speed arcade racer across procedurally generated nebulae. Dodge asteroids, chain boost gates and chase the constellation record.",
+      "developer": "Kiwi Foundry",
+      "publisher": "Kiwi Foundry",
+      "release_date": "2026-01-15",
+      "genres": [
+        "Racing",
+        "Arcade"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "arcade",
+        "space",
+        "singleplayer"
+      ],
+      "cover_image": "/demo-files/covers/starlight-runner.svg",
+      "size_bytes": 8388608,
+      "version": "1.4.2",
+      "download_url": "/demo-files/starlight-runner.zip",
+      "filename": "starlight-runner-1.4.2.zip",
+      "sha256": "eb18b04fd2865327cb21b84663bfb9aa58d6267e15dd569a85a8d9ebbdc46630",
+      "source": "demo-local",
+      "license": "authorized",
+      "popularity": 98,
+      "download_count": 0,
+      "scraped_at": "2026-08-24T03:57:35.238287",
+      "created_at": "2026-08-24T03:55:52.693830",
+      "updated_at": "2026-08-24T03:57:35.239067"
+    },
+    {
+      "id": "demo-local:pixel-dungeon-deluxe",
+      "title": "Pixel Dungeon Deluxe",
+      "description": "Turn-based roguelike dungeon crawler with hand-pixelled monsters, sticky-fingered goblins and a fiendish final boss.",
+      "developer": "Basement Owl Studio",
+      "publisher": "Basement Owl Studio",
+      "release_date": "2025-11-02",
+      "genres": [
+        "RPG",
+        "Roguelike"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "roguelike",
+        "pixel-art",
+        "turn-based"
+      ],
+      "cover_image": "/demo-files/covers/pixel-dungeon-deluxe.svg",
+      "size_bytes": 15728640,
+      "version": "2.1.0",
+      "download_url": "/demo-files/pixel-dungeon-deluxe.zip",
+      "filename": "pixel-dungeon-deluxe-2.1.0.zip",
+      "sha256": "c9abb255c19770325c89b9994697b80a0992c4d51cd74f2f4358ae27f9516e27",
+      "source": "demo-local",
+      "license": "authorized",
+      "popularity": 91,
+      "download_count": 0,
+      "scraped_at": "2026-08-24T03:57:35.240172",
+      "created_at": "2026-08-24T03:55:52.693839",
+      "updated_at": "2026-08-24T03:57:35.240505"
+    },
+    {
+      "id": "demo-local:neon-serpent",
+      "title": "Neon Serpent",
+      "description": "The classic snake, rebuilt with synthwave palettes, speed ramps and a leaderboard that only remembers your best run.",
+      "developer": "Two Vectors",
+      "publisher": "Kiwi Foundry",
+      "release_date": "2026-03-08",
+      "genres": [
+        "Arcade"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "retro",
+        "arcade",
+        "score-attack"
+      ],
+      "cover_image": "/demo-files/covers/neon-serpent.svg",
+      "size_bytes": 3145728,
+      "version": "1.0.9",
+      "download_url": "/demo-files/neon-serpent.zip",
+      "filename": "neon-serpent-1.0.9.zip",
+      "sha256": "aa599620352654d5e05d76b57c8ad76ce651c3563d9559d7155e7e6192c03898",
+      "source": "demo-local",
+      "license": "authorized",
+      "popularity": 84,
+      "download_count": 1,
+      "scraped_at": "2026-08-24T03:57:35.241417",
+      "created_at": "2026-08-24T03:55:52.693840",
+      "updated_at": "2026-08-24T03:57:35.241701"
+    },
+    {
+      "id": "demo-local:orbital-tactics",
+      "title": "Orbital Tactics",
+      "description": "Pause-anytime grand strategy across a hand-crafted solar system. Manage fleets, trade routes and planetary defences.",
+      "developer": "Gravity Well Games",
+      "publisher": "Gravity Well Games",
+      "release_date": "2025-08-19",
+      "genres": [
+        "Strategy",
+        "Simulation"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "strategy",
+        "sci-fi",
+        "management"
+      ],
+      "cover_image": "/demo-files/covers/orbital-tactics.svg",
+      "size_bytes": 25165824,
+      "version": "3.0.1",
+      "download_url": "/demo-files/orbital-tactics.zip",
+      "filename": "orbital-tactics-3.0.1.zip",
+      "sha256": "71aaf653160b9c6f72b8dad6fdeb2cd27d813af11cc2ccb80856d1775e00e87c",
+      "source": "demo-local",
+      "license": "authorized",
+      "popularity": 88,
+      "download_count": 1,
+      "scraped_at": "2026-08-24T03:57:35.242517",
+      "created_at": "2026-08-24T03:55:52.693842",
+      "updated_at": "2026-08-24T03:57:35.242789"
+    },
+    {
+      "id": "demo-local:cave-blaster",
+      "title": "Cave Blaster",
+      "description": "A tight platformer-shooter about digging too deep, lighting too few torches and blasting everything that glows.",
+      "developer": "Basement Owl Studio",
+      "publisher": "Kiwi Foundry",
+      "release_date": "2026-05-30",
+      "genres": [
+        "Action",
+        "Platformer",
+        "Indie"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "platformer",
+        "action",
+        "mining"
+      ],
+      "cover_image": "/demo-files/covers/cave-blaster.svg",
+      "size_bytes": 6291456,
+      "version": "0.9.7",
+      "download_url": "/demo-files/cave-blaster.zip",
+      "filename": "cave-blaster-0.9.7.zip",
+      "sha256": "e39e9d606bbfd56dfc0a0cac031dc08eaff0a82fc58c395ef36dc357a5570a11",
+      "source": "demo-local",
+      "license": "authorized",
+      "popularity": 76,
+      "download_count": 1,
+      "scraped_at": "2026-08-24T03:57:35.243887",
+      "created_at": "2026-08-24T03:55:52.693843",
+      "updated_at": "2026-08-24T03:57:35.244339"
+    },
+    {
+      "id": "demo-local:isometric-farmer",
+      "title": "Isometric Farmer",
+      "description": "Cosy isometric farming sim with crop rotation, seasons and an alarming number of chickens.",
+      "developer": "Two Vectors",
+      "publisher": "Two Vectors",
+      "release_date": "2026-07-04",
+      "genres": [
+        "Simulation",
+        "Casual",
+        "Indie"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "cosy",
+        "farming",
+        "building"
+      ],
+      "cover_image": "/demo-files/covers/isometric-farmer.svg",
+      "size_bytes": 12582912,
+      "version": "1.2.3",
+      "download_url": "/demo-files/isometric-farmer.zip",
+      "filename": "isometric-farmer-1.2.3.zip",
+      "sha256": "f969e5f0a58d1f0c4d66f04e44885f20e6ebee085c8b95f7f0bac02d058dd00e",
+      "source": "demo-local",
+      "license": "authorized",
+      "popularity": 82,
+      "download_count": 0,
+      "scraped_at": "2026-08-24T03:57:35.245429",
+      "created_at": "2026-08-24T03:55:52.693844",
+      "updated_at": "2026-08-24T03:57:35.245797"
+    }
+  ]
+}

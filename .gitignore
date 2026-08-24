@@ -1,0 +1,24 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# runtime state (never commit catalogs of downloaded files / logs)
+data/kiwihub.db*
+data/demo-files/
+data/downloads.json
+downloads/*
+!downloads/.gitkeep
+logs/*
+!logs/.gitkeep
+run/
+*.pid
+
+# local secrets
+backend/.env
+.env
